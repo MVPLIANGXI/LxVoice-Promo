@@ -4,7 +4,7 @@
 
 ## 成品视频
 
-- **90.2 秒完整宣传片（v0.1.0）**：[`out/LXV-Promo-Master-2026-12-31.mp4`](./out/LXV-Promo-Master-2026-12-31.mp4)（1920×1080，30fps，H.264 + 48kHz 立体声 AAC，也可在本仓库 **Releases → `v0.1.0`** 页面直接下载）
+- **90.2 秒完整宣传片（v0.1.0）**：[`out/LXV-Promo-Master-2026-12-31.mp4`](./out/LXV-Promo-Master-2026-12-31.mp4)（1920×1080，30fps，H.264 + 48kHz 立体声 AAC，点进文件页后点击 **Download / View raw** 即可直接下载）
 - **第一幕独立原型（Shot 1，60fps）**：[`out/shot1-1080p60.mp4`](./out/shot1-1080p60.mp4)
 
 ## 目录结构
