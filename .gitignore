@@ -1,0 +1,8 @@
+node_modules/
+build/
+out/qa-stills/
+out/preview/
+public/audio/velvet-orbit.wav
+.DS_Store
+Thumbs.db
+*.log
