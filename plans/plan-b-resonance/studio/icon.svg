@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- Lxvoice 临时图标 LXV（2026-11-12，以后再改）。由 tools/app-icon/Make-AppIcon.ps1 导出，改图请改脚本里的 $Design256 再重新生成。 -->
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="#005FB8"/>
+  <g fill="#FFFFFF">
+    <polygon points="34,88 54,88 54,148 78,148 78,168 34,168"/>
+    <polygon points="88,88 112,88 150,168 126,168"/>
+    <polygon points="126,88 150,88 112,168 88,168"/>
+    <polygon points="160,88 184,88 203,168 179,168"/>
+    <polygon points="198,88 222,88 203,168 179,168"/>
+  </g>
+</svg>

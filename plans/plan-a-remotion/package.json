@@ -2,6 +2,7 @@
   "name": "lxv-promo",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "LXV (Lxvoice) promotional video motion graphics project powered by Remotion",
   "scripts": {
     "generate:sfx": "node scripts/generate-sfx.mjs",

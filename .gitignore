@@ -1,8 +1,40 @@
+# Dependencies & build caches
 node_modules/
 build/
-out/qa-stills/
-out/preview/
-public/audio/velvet-orbit.wav
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+plans/plan-b-resonance/env/
+
+# Plan A local renders & QA outputs
+out/
+plans/plan-a-remotion/out/
+plans/plan-a-remotion/public/audio/velvet-orbit.wav
+
+# Plan B generated intermediates & scratch QA stills (keep Frames.jpg & env.npy)
+plans/plan-b-resonance/studio/mono.raw
+plans/plan-b-resonance/studio/mix.wav
+plans/plan-b-resonance/studio/check.wav
+plans/plan-b-resonance/studio/*.jpg
+
+# All video files & local raw 4K/1080p footage (never upload videos to GitHub)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.wmv
+*.flv
+*.prores
+*.mxf
+videos/
+footage/
+local-videos/
+references/
+
+# OS & logs
 .DS_Store
 Thumbs.db
 *.log
